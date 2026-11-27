@@ -159,3 +159,21 @@ picks a random item from a tag, distributed at random. used in block loot tables
   "tag": "arcana:mineral_gifts"
 }
 ```
+
+## loot swap (enchantment effect)
+
+replaces dropped items according to an item registry mapping. currently only allows `arcana:transmutative` and `arcana:purifying` as maps. example:
+```json
+"effects": {
+  "arcana:loot_swap": [
+    {
+      "mapping": "arcana:purifying",
+      "chance": {
+        "type": "minecraft:linear",
+        "base": 0.2,
+        "per_level_above_first": 0.2
+      }
+    }
+  ]
+}
+```
